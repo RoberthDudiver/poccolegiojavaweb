@@ -1,0 +1,38 @@
+# Maven / build
+target/
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+*.iws
+
+# Logs
+*.log
+logs/
+tomcat-logs/
+catalina.out
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.class
+*.tmp
+*.bak
+*.swp
+~$*
+
+# Configuración de entorno local
+src/main/resources/config.properties
+
+# Archivos específicos del entorno de desarrollo
+*.env
+*.bat
+*.sh
